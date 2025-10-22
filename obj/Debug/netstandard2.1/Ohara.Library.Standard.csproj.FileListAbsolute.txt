@@ -1,0 +1,11 @@
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.AssemblyInfoInputs.cache
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.AssemblyInfo.cs
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.csproj.CoreCompileInputs.cache
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.sourcelink.json
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.csproj.AssemblyReference.cache
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\bin\Debug\netstandard2.1\Ohara.Library.Standard.deps.json
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\bin\Debug\netstandard2.1\Ohara.Library.Standard.dll
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\bin\Debug\netstandard2.1\Ohara.Library.Standard.pdb
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.dll
+C:\Docs\Git\Digistics-SD-Server\source\trunk\Ohara.Library.Standard\obj\Debug\netstandard2.1\Ohara.Library.Standard.pdb
